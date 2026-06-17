@@ -102,5 +102,7 @@ func help() {
 	fmt.Println("  fetch <repo>...: fetches one or more packages from github (concurrently)")
 	fmt.Println("  list: lists all packages")
 	fmt.Println("  trash|remove <repo>...: removes one or more packages")
+	fmt.Println("  env: prints required environment variables")
+	fmt.Println("  clean: purges temporary files")
 	os.Exit(0)
 }

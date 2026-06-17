@@ -91,6 +91,6 @@ To make them permanent, add the relevant lines (or `eval "$(serker env)"`) to yo
 
 ## Limitations
 
-- No version or tag pinning — serker builds whatever the default branch currently has.
+- No version or tag pinning so  serker builds whatever the default branch currently has.
 - The repository must use one of the supported build systems (CMake, Zig, or Make).
 - Because everything is built from source, it's slower than manifest-based package managers.
